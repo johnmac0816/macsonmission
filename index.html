@@ -3,267 +3,269 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Macs on Mission — John & Rina Macadangdang, Chiang Mai</title>
+  <title>Macs on Mission · John & Rina Macadangdang, Chiang Mai</title>
   <meta name="description" content="John and Rina Macadangdang are Filipino missionaries in Chiang Mai, Thailand, reaching university students, villages and unreached peoples with the gospel.">
   <meta property="og:title" content="Macs on Mission">
   <meta property="og:description" content="A Filipino missionary family reaching northern Thailand with the gospel.">
   <meta property="og:image" content="assets/img/hero-ridge.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <!-- Calibri where installed; Carlito (a metric-identical open copy of Calibri) everywhere else -->
-  <link href="https://fonts.googleapis.com/css2?family=Carlito:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=21">
+  <link href="https://fonts.googleapis.com/css2?family=Anuphan:wght@400;500;600;700&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=30">
+  <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
 
-  <header class="site-header" id="header">
-    <div class="header-inner">
-      <a class="brand" href="#top">Macs on Mission</a>
-      <nav class="nav" aria-label="Main">
-        <a href="#story">Our story</a>
-        <a href="#work">What we do</a>
-        <a href="#ministries">Where we serve</a>
-        <a href="#give" class="nav-give">Give</a>
+  <header>
+    <div class="bar">
+      <a class="brand" href="#top" aria-label="Macs on Mission, home">
+        <svg class="logo" viewBox="0 0 40 40" aria-hidden="true"><path d="M3 34 15 12l7 11 5-7 10 18z" fill="currentColor"/><circle cx="30" cy="9" r="4" fill="#FFC94D"/></svg>
+        <span>Macs on Mission</span>
+      </a>
+      <nav id="site-nav" aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#path">What we do</a>
+        <a href="#ministries">Ministries</a>
+        <a href="#life">Photos</a>
+        <a href="#updates">Updates</a>
       </nav>
-      <button class="nav-toggle" aria-expanded="false" aria-controls="mobile-nav">Menu</button>
+      <div class="tools">
+        <a class="btn pop small" href="#give">Give</a>
+        <button class="burger" id="burger" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
     </div>
-    <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile">
-      <a href="#story">Our story</a>
-      <a href="#work">What we do</a>
-      <a href="#ministries">Where we serve</a>
-      <a href="#updates">Updates</a>
-      <a href="#give">Give</a>
-    </nav>
   </header>
 
   <main id="main">
-    <!-- HERO: full-screen, two of John's own photos crossfading -->
+    <!-- HERO -->
     <section class="hero" id="top">
-      <div class="hero-bg" aria-hidden="true">
-        <div class="hero-photo hero-a"></div>
-        <div class="hero-photo hero-b"></div>
-      </div>
-      <div class="hero-meta">
-        <span id="cm-time">Chiang Mai</span>
-        <span id="cm-date">Northern Thailand</span>
-      </div>
-      <div class="hero-content">
-        <div class="hero-text">
-        <h1>Over 3 billion people have never heard the name of Jesus.</h1>
-        <div class="hero-side">
-          <p>We're John and Rina Macadangdang, a Filipino family living in Chiang Mai. We go up the mountain roads, into the villages and onto the campuses, so more people get to hear it.</p>
-          <a class="btn btn-light" href="#give"><span aria-hidden="true">⤷</span> Partner with us</a>
-        </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- STATEMENT -->
-    <section class="statement band-stone" id="story">
-      <div class="wrap statement-grid">
-        <span class="tag">[ Our story ]</span>
-        <div>
-          <p class="big">We said yes to Thailand in 2004. In 2022 we packed up three kids and moved to Chiang Mai for good. Today we serve full-time with Within Reach Global, walking with students, village churches and people who have never had a real chance to hear the gospel.</p>
-          <a class="link-line" href="#meet"><span aria-hidden="true">⤷</span> Meet John &amp; Rina</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- PHOTO PAIR -->
-    <section class="photo-pair" aria-label="Our family in Chiang Mai">
-      <figure><img src="assets/img/family.jpg" alt="The Macadangdang family by a lake with mountains behind" loading="lazy"></figure>
-      <figure><img src="assets/img/crowd.jpg" alt="Young people worshipping with hands raised at a youth conference" loading="lazy"></figure>
-    </section>
-
-    <!-- HOW A LIFE GETS REACHED -->
-    <section class="work" id="work">
       <div class="wrap">
-        <div class="section-head">
-          <span class="tag">[ What we do ]</span>
-          <h2>How a life gets reached</h2>
-        </div>
-        <ol class="path">
-          <li>
-            <img src="assets/img/evangelize.jpg" alt="Karen women laughing and raising hands at a village gathering" loading="lazy">
-            <div class="path-text">
-              <span class="step">01 &nbsp;Evangelize</span>
-              <p>We go where people already are: campuses, markets, cafés and hill-tribe villages. We share the good news in a way that makes sense in Thailand.</p>
-            </div>
-          </li>
-          <li>
-            <img src="assets/img/disciple.jpg" alt="Young people laying hands on a friend and praying" loading="lazy">
-            <div class="path-text">
-              <span class="step">02 &nbsp;Disciple</span>
-              <p>We don't hand people a tract and leave. We do life with them: Bible study, prayer, meals and hard questions.</p>
-            </div>
-          </li>
-          <li>
-            <img src="assets/img/commission.jpg" alt="A baptism in an outdoor pool surrounded by trees" loading="lazy">
-            <div class="path-text">
-              <span class="step">03 &nbsp;Commission</span>
-              <p>Disciples become disciple-makers, sent back to the dorms, families and villages only they can reach.</p>
-            </div>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- WHERE WE SERVE: featured-trip layout -->
-    <section class="ministries band-stone" id="ministries">
-      <div class="wrap">
-        <div class="section-head row">
-          <div>
-            <span class="tag">[ Where we serve ]</span>
-            <h2>Five ministries. One prayer.</h2>
+        <div class="stack">
+          <span class="eyebrow">Missionaries · Chiang Mai, Thailand</span>
+          <h1>Over 3 billion people have never heard the name of <mark class="hl">Jesus.</mark></h1>
+          <p>We're John and Rina Macadangdang, a Filipino missionary family in Chiang Mai. We go to the campuses, the cafés and the hill-tribe villages so more people get to hear it.</p>
+          <div class="btns">
+            <a class="btn pop" href="#give">Partner with us</a>
+            <a class="btn ghost" href="#about">Meet the Macs</a>
           </div>
-          <p class="head-note">Gospel breakthrough in Thailand, through prayer, discipleship and locally rooted churches.</p>
         </div>
+        <div class="heroart">
+          <div class="heroclip"><img class="heroimg" src="assets/img/hero-ridge.jpg" alt="John smiling on a ridge above the green mountains of northern Thailand"></div>
+          <span class="badge">Since 2004 · Chiang Mai</span>
+        </div>
+      </div>
+    </section>
 
-        <article class="trip">
-          <img src="assets/img/house219.jpg" alt="Students worshipping together on a warm evening at House 219" loading="lazy">
-          <div class="trip-text">
-            <span class="trip-meta">Chiang Mai city &nbsp;/&nbsp; Students and young professionals</span>
+    <!-- VERSE -->
+    <section class="verse">
+      <div class="wrap">
+        <blockquote>“Go and make disciples of all nations.”</blockquote>
+        <cite>Matthew 28:19</cite>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <div class="wrap two">
+        <div class="stack reveal">
+          <span class="eyebrow">Our story</span>
+          <h2>A Filipino family, <mark class="hl">sent to Thailand.</mark></h2>
+          <p>We said yes to Thailand in 2004. In 2022 we packed up three kids, Jet, Kari and Cayla, and moved to Chiang Mai for good.</p>
+          <p>Before that, we spent 14 years as youth pastors at Jesus' Flock Church in the Philippines and 17 years with the prayer movement Jesus Revolution Now. Today we serve full-time with <a href="https://withinreachglobal.org" target="_blank" rel="noopener">Within Reach Global</a>, where John is on the leadership team.</p>
+          <div class="stats">
+            <div class="stat"><strong>2004</strong><span>First said yes to Thailand</span></div>
+            <div class="stat"><strong>5</strong><span>Ministries we lead</span></div>
+            <div class="stat"><strong>7</strong><span>Universities we reach</span></div>
+          </div>
+        </div>
+        <div class="reveal">
+          <img class="photo" src="assets/img/family.jpg" alt="The Macadangdang family by a lake with mountains behind" loading="lazy">
+          <img class="photo second" src="assets/img/john-rina.jpg" alt="John and Rina by a lake in Chiang Mai" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <!-- TICKER -->
+    <div class="ticker" aria-hidden="true">
+      <div class="track">
+        <span><b>✦</b>Evangelize</span><span><b>✦</b>Disciple</span><span><b>✦</b>Commission</span><span><b>✦</b>House 219</span><span><b>✦</b>UNI</span><span><b>✦</b>Karen villages</span><span><b>✦</b>San Kamphaeng</span><span><b>✦</b>House of Prayer</span>
+        <span><b>✦</b>Evangelize</span><span><b>✦</b>Disciple</span><span><b>✦</b>Commission</span><span><b>✦</b>House 219</span><span><b>✦</b>UNI</span><span><b>✦</b>Karen villages</span><span><b>✦</b>San Kamphaeng</span><span><b>✦</b>House of Prayer</span>
+      </div>
+    </div>
+
+    <!-- PATH -->
+    <section class="band" id="path">
+      <svg class="bigmark" viewBox="0 0 40 40" aria-hidden="true"><path d="M3 34 15 12l7 11 5-7 10 18z" fill="#1FC8BE"/></svg>
+      <div class="wrap">
+        <span class="eyebrow">What we do</span>
+        <h2 class="reveal">How a life <mark class="hl">gets reached.</mark></h2>
+        <div class="three">
+          <div class="reveal">
+            <img class="pathimg" src="assets/img/evangelize.jpg" alt="Karen women laughing and raising hands at a village gathering" loading="lazy">
+            <h3>Evangelize</h3>
+            <p>We go where people already are: campuses, markets, cafés and hill-tribe villages, sharing the good news in a way that makes sense in Thailand.</p>
+          </div>
+          <div class="reveal">
+            <img class="pathimg" src="assets/img/disciple.jpg" alt="Young people laying hands on a friend and praying" loading="lazy">
+            <h3>Disciple</h3>
+            <p>No tract-and-leave. We do life together: Bible study, prayer, meals and hard questions.</p>
+          </div>
+          <div class="reveal">
+            <img class="pathimg" src="assets/img/commission.jpg" alt="A baptism in an outdoor pool surrounded by trees" loading="lazy">
+            <h3>Commission</h3>
+            <p>Disciples become disciple-makers, sent back to the dorms, families and villages only they can reach.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDING WORDS -->
+    <div class="slide" aria-hidden="true">
+      <div class="words" id="slide-words"><span class="o">Go.</span><span class="f">Make</span><span class="y">disciples.</span><span class="o">Go.</span><span class="f">Make</span><span class="y">disciples.</span></div>
+    </div>
+
+    <!-- MINISTRIES -->
+    <section id="ministries">
+      <div class="wrap">
+        <span class="eyebrow">Where we serve</span>
+        <h2 class="reveal">Five ministries. <mark class="hl">One prayer.</mark></h2>
+        <p class="sub reveal">Gospel breakthrough in Thailand, through prayer, discipleship and locally rooted churches.</p>
+        <div class="mgrid">
+          <article class="card mcard reveal">
+            <img src="assets/img/house219.jpg" alt="Students worshipping on a Sunday evening at House 219" loading="lazy">
             <h3>House 219</h3>
-            <p>A church plant for college students and young professionals. A family to belong to, not just a service to attend.</p>
-          </div>
-        </article>
-
-        <article class="trip">
-          <img src="assets/img/uni.jpg" alt="Students packed into a red songthaew truck on the way to an outreach" loading="lazy">
-          <div class="trip-text">
-            <span class="trip-meta">Seven campuses &nbsp;/&nbsp; University Network for Impact</span>
+            <p>A church home for university students, Sundays at Red Panda Cafe, across from Chiang Mai University.</p>
+            <a class="more" href="https://house219.church" target="_blank" rel="noopener">Visit house219.church</a>
+          </article>
+          <article class="card mcard reveal">
+            <img src="assets/img/uni.jpg" alt="Students packed into a red songthaew truck on the way to an outreach" loading="lazy">
             <h3>UNI</h3>
-            <p>Campus ministry across seven Chiang Mai universities. Thailand's students are its future leaders. Reach them, and you reach a nation.</p>
-          </div>
-        </article>
-
-        <article class="trip">
-          <img src="assets/img/karen.jpg" alt="John smiling with a Karen grandmother in a mountain village" loading="lazy">
-          <div class="trip-text">
-            <span class="trip-meta">Southern Chiang Mai province &nbsp;/&nbsp; Hill-tribe villages</span>
+            <p>University Network for Impact. Campus ministry across seven Chiang Mai universities.</p>
+          </article>
+          <article class="card mcard reveal">
+            <img src="assets/img/karen.jpg" alt="John smiling with a Karen grandmother in a mountain village" loading="lazy">
             <h3>Karen hill tribe ministry</h3>
-            <p>Up the mountain roads to stand with Karen pastors and believers in their own villages.</p>
-          </div>
-        </article>
-
-        <article class="trip">
-          <img src="assets/img/skcc.jpg" alt="Children learning together at the San Kamphaeng Community Center" loading="lazy">
-          <div class="trip-text">
-            <span class="trip-meta">San Kamphaeng &nbsp;/&nbsp; Community center</span>
+            <p>Up the mountain roads to stand with Karen pastors and believers in southern Chiang Mai.</p>
+          </article>
+          <article class="card mcard reveal">
+            <img src="assets/img/skcc.jpg" alt="Children learning at the San Kamphaeng Community Center" loading="lazy">
             <h3>San Kamphaeng Community Center</h3>
-            <p>Practical love for a local community: classes, meals and friendship that open doors for the gospel.</p>
-          </div>
-        </article>
-
-        <article class="trip">
-          <img src="assets/img/cmhop.jpg" alt="Hands laid on the Thai flag in prayer" loading="lazy">
-          <div class="trip-text">
-            <span class="trip-meta">Every week &nbsp;/&nbsp; Prayer for the nation</span>
+            <p>Classes, meals and friendship that open doors for the gospel in a local community.</p>
+          </article>
+          <article class="card mcard reveal">
+            <img src="assets/img/cmhop.jpg" alt="Hands laid on the Thai flag in prayer" loading="lazy">
             <h3>Chiang Mai House of Prayer</h3>
-            <p>The foundation under everything we build. The city and the nation, prayed for week after week.</p>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <!-- QUOTE over black-and-white photo -->
-    <section class="quote">
-      <div class="wrap">
-        <blockquote>
-          <p>“Go and make disciples of all nations.”</p>
-          <cite>Matthew 28:19</cite>
-        </blockquote>
-      </div>
-    </section>
-
-    <!-- MEET JOHN & RINA -->
-    <section class="meet band-charcoal" id="meet">
-      <div class="wrap meet-grid">
-        <div>
-          <span class="tag">[ Meet us ]</span>
-          <h2>John &amp; Rina</h2>
-          <p>We spent 14 years as youth pastors at Jesus' Flock Church in the Philippines, and 17 years with the prayer movement Jesus Revolution Now, sending short-term teams and walking with pastors across Asia.</p>
-          <p>Now we raise our three kids, Jet, Kari and Cayla, in Chiang Mai. John serves on the leadership team of Within Reach Global. Rina is in it with him, every step.</p>
-          <a class="btn btn-line" href="https://macsonmission.com/#join-us"><span aria-hidden="true">⤷</span> Book a call with us</a>
+            <p>The foundation under everything. The city and the nation, prayed for week after week.</p>
+          </article>
         </div>
-        <figure><img src="assets/img/john-rina.jpg" alt="John and Rina by a lake with the mountains of Chiang Mai behind them" loading="lazy"></figure>
+      </div>
+    </section>
+
+    <!-- LIFE / GALLERY -->
+    <section class="life" id="life">
+      <div class="wrap">
+        <div class="life-head">
+          <div>
+            <span class="eyebrow">Life on mission</span>
+            <h2 class="reveal">Out on the <mark class="hl">road.</mark></h2>
+          </div>
+          <div class="life-nav">
+            <button id="life-prev" aria-label="Previous photos">←</button>
+            <button id="life-next" aria-label="Next photos">→</button>
+          </div>
+        </div>
+        <div class="gal carousel" id="life-track">
+          <img class="big" src="assets/img/hero-village.jpg" alt="A Karen village gathering in the forest" loading="lazy">
+          <img src="assets/img/g-songthaew.jpg" alt="Students riding in a songthaew" loading="lazy">
+          <img src="assets/img/g-villagers.jpg" alt="Karen villagers at an outreach" loading="lazy">
+          <img class="wide" src="assets/img/g-team-mountains.jpg" alt="The team in front of the mountains under a blue sky" loading="lazy">
+          <img class="big" src="assets/img/truck.jpg" alt="The ministry truck parked in a mountain village" loading="lazy">
+          <img src="assets/img/g-flag-prayer.jpg" alt="Praying over the Thai flag" loading="lazy">
+          <img src="assets/img/g-campus-crowd.jpg" alt="A big group of students on campus" loading="lazy">
+          <img class="wide" src="assets/img/g-worship-night.jpg" alt="A worship night at House 219" loading="lazy">
+          <img class="big" src="assets/img/crowd.jpg" alt="Young people worshipping with hands raised" loading="lazy">
+          <img src="assets/img/g-forest-gathering.jpg" alt="An outdoor gathering among the trees" loading="lazy">
+          <img src="assets/img/river.jpg" alt="Students crossing a mountain river at camp" loading="lazy">
+          <img class="wide bw" src="assets/img/preach.jpg" alt="John preaching to a crowd" loading="lazy">
+          <img src="assets/img/g-camp.jpg" alt="A big group at a forest camp" loading="lazy">
+        </div>
       </div>
     </section>
 
     <!-- UPDATES -->
-    <section class="updates band-stone" id="updates">
-      <div class="wrap updates-grid">
-        <div>
-          <span class="tag">[ Updates ]</span>
-          <h2>From the field</h2>
-          <ul class="update-list">
-            <li><a href="https://macsonmission.com/news/"><span class="u-date">Q2 2026</span><span class="u-title">Second quarter newsletter</span></a></li>
-            <li><a href="https://macsonmission.com/news/"><span class="u-date">Q1 2026</span><span class="u-title">First quarter Thailand missions update</span></a></li>
-            <li><a href="https://macsonmission.com/news/"><span class="u-date">Dec 2025</span><span class="u-title">Merry Christmas from the Macs</span></a></li>
+    <section id="updates">
+      <div class="wrap two">
+        <div class="stack reveal">
+          <span class="eyebrow">Updates</span>
+          <h2>From the field.</h2>
+          <ul class="updates-list">
+            <li><a href="https://macsonmission.com/news/"><span class="n">Q2 2026</span>Second quarter newsletter</a></li>
+            <li><a href="https://macsonmission.com/news/"><span class="n">Q1 2026</span>First quarter Thailand missions update</a></li>
+            <li><a href="https://macsonmission.com/news/"><span class="n">Dec 2025</span>Merry Christmas from the Macs</a></li>
           </ul>
         </div>
-        <form class="signup" action="#" method="post" onsubmit="return false;">
-          <label for="email">Newsletter</label>
+        <form class="card signup reveal" action="#" method="post" onsubmit="return false;">
+          <h3>Get the newsletter</h3>
           <p>Stories, prayer needs and photos from northern Thailand, four times a year.</p>
-          <div class="signup-row">
-            <input id="email" type="email" name="email" placeholder="Email address" required>
-            <button class="btn btn-dark" type="submit">Subscribe</button>
-          </div>
+          <label class="sr" for="email">Email address</label>
+          <input id="email" type="email" name="email" placeholder="you@example.com" required>
+          <button class="btn sky" type="submit">Subscribe</button>
         </form>
       </div>
     </section>
 
-    <!-- CTA BAND: the truck on the village road -->
-    <section class="cta-band">
-      <div class="wrap">
-        <h2>Send us. Stand with us.</h2>
-        <p>Our monthly need is $3,500. Every partner puts more fuel in the truck and more Bibles in the villages.</p>
-        <a class="btn btn-light" href="https://donorbox.org/john-and-rina-macadangdang" target="_blank" rel="noopener"><span aria-hidden="true">⤷</span> Give monthly</a>
-      </div>
-    </section>
-
-    <!-- GIVE DETAILS -->
-    <section class="give band-stone" id="give">
-      <div class="wrap give-grid">
-        <div>
-          <span class="tag">[ Give ]</span>
-          <h2>Ways to give</h2>
-          <p>Your gift keeps a family of five on the field: rent, daily living, medical care and insurance, schooling for three kids, and personal needs. It frees us to give our days to students and villages instead of fundraising.</p>
+    <!-- GIVE -->
+    <section class="band give" id="give">
+      <div class="wrap two">
+        <div class="stack reveal">
+          <span class="eyebrow">Give</span>
+          <h2>Send us. <mark class="hl">Stand with us.</mark></h2>
+          <p class="lead">Our monthly need is <span class="pop">$3,500</span>.</p>
+          <p>Your gift keeps a family of five on the field and frees us to give our days to students and villages instead of fundraising. It covers:</p>
+          <ul class="needs">
+            <li>Rent and daily living</li>
+            <li>Medical care and insurance</li>
+            <li>Schooling for three kids</li>
+            <li>Travel to campuses and villages</li>
+          </ul>
+          <div class="btns">
+            <a class="btn pop" href="https://donorbox.org/john-and-rina-macadangdang" target="_blank" rel="noopener">Give monthly</a>
+            <a class="btn ghost" href="https://macsonmission.com/#join-us">Book a call</a>
+          </div>
         </div>
-        <dl class="give-ways">
-          <div><dt>Donorbox</dt><dd>One-time or monthly, by card. <a href="https://donorbox.org/john-and-rina-macadangdang" target="_blank" rel="noopener">Give online</a></dd></div>
-          <div><dt>PayPal</dt><dd>One-time or recurring.</dd></div>
-          <div><dt>UnionBank (Philippines)</dt><dd>John Lansang Macadangdang<br>1093 5087 0299</dd></div>
-          <div><dt>GCash</dt><dd>John Lansang Macadangdang<br>0908 861 6133</dd></div>
-        </dl>
+        <div class="card ways reveal">
+          <h3>Ways to give</h3>
+          <dl>
+            <dt>Donorbox</dt><dd>One-time or monthly, by card. <a href="https://donorbox.org/john-and-rina-macadangdang" target="_blank" rel="noopener">Give online</a></dd>
+            <dt>PayPal</dt><dd>One-time or recurring.</dd>
+            <dt>UnionBank</dt><dd>John Lansang Macadangdang<br>1093 5087 0299</dd>
+            <dt>GCash</dt><dd>John Lansang Macadangdang<br>0908 861 6133</dd>
+          </dl>
+        </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer band-charcoal">
+  <footer>
     <div class="wrap">
-      <p class="footer-big">Go. Make disciples.</p>
-      <div class="footer-grid">
-        <div>
-          <p class="footer-h">Macs on Mission</p>
-          <p>Serving with Within Reach Global in Chiang Mai, Thailand.</p>
-        </div>
-        <div>
-          <p class="footer-h">John</p>
-          <a href="https://facebook.com/john.mac.756859" target="_blank" rel="noopener">Facebook</a>
-          <a href="https://instagram.com/burning_mac" target="_blank" rel="noopener">Instagram</a>
-        </div>
-        <div>
-          <p class="footer-h">Rina</p>
-          <a href="https://facebook.com/rinamac" target="_blank" rel="noopener">Facebook</a>
-          <a href="https://instagram.com/rina_mac" target="_blank" rel="noopener">Instagram</a>
-        </div>
+      <div>
+        <strong class="foot-name">Macs on Mission</strong>
+        <p>Serving with <a href="https://withinreachglobal.org" target="_blank" rel="noopener">Within Reach Global</a> in Chiang Mai, Thailand.</p>
+        <p>© <span id="year">2026</span> John &amp; Rina Macadangdang</p>
       </div>
-      <p class="footer-base">© <span id="year">2026</span> John &amp; Rina Macadangdang</p>
+      <div class="social">
+        <a href="https://facebook.com/john.mac.756859" target="_blank" rel="noopener">John on Facebook</a>
+        <a href="https://instagram.com/burning_mac" target="_blank" rel="noopener">John on Instagram</a>
+        <a href="https://facebook.com/rinamac" target="_blank" rel="noopener">Rina on Facebook</a>
+        <a href="https://instagram.com/rina_mac" target="_blank" rel="noopener">Rina on Instagram</a>
+        <a href="https://house219.church" target="_blank" rel="noopener">House 219</a>
+      </div>
     </div>
   </footer>
 
-  <script src="main.js?v=21"></script>
+  <script src="main.js?v=30"></script>
 </body>
 </html>
