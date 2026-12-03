@@ -1,0 +1,240 @@
+/* Macs on Mission — palette drawn from northern Thai indigo cloth (mor hom),
+   marigold offerings, and Doi Suthep forest green. */
+:root {
+  --indigo: #1E2A5E;
+  --indigo-deep: #131B3F;
+  --marigold: #E9A23B;
+  --marigold-soft: #F6D9A6;
+  --forest: #2E5A45;
+  --paper: #F6F7F3;
+  --ink: #1A1D2B;
+  --muted: #555B6E;
+  --line: #D9DCE3;
+
+  --display: "Bricolage Grotesque", system-ui, sans-serif;
+  --body: "Source Serif 4", Georgia, serif;
+
+  --step--1: 0.875rem;
+  --step-0: 1.125rem;
+  --step-1: 1.375rem;
+  --step-2: 1.75rem;
+  --step-3: 2.5rem;
+  --step-4: clamp(2.75rem, 7vw, 5.5rem);
+
+  --wrap: 72rem;
+  --gap: clamp(1.25rem, 3vw, 2.5rem);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--body);
+  font-size: var(--step-0);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+img { max-width: 100%; display: block; }
+a { color: var(--indigo); text-underline-offset: 3px; }
+a:hover { color: var(--forest); }
+:focus-visible { outline: 3px solid var(--marigold); outline-offset: 3px; border-radius: 2px; }
+
+h1, h2, h3, .brand, .btn, dt, .footer-h, .hero-place, .u-date {
+  font-family: var(--display);
+  letter-spacing: -0.01em;
+}
+h2 { font-size: var(--step-3); line-height: 1.1; margin: 0 0 1rem; font-weight: 800; }
+h3 { font-size: var(--step-1); line-height: 1.25; margin: 0 0 .5rem; font-weight: 700; }
+p { margin: 0 0 1rem; max-width: 65ch; }
+.lead { font-size: var(--step-1); line-height: 1.5; }
+.section-intro { color: var(--muted); font-size: var(--step-1); line-height: 1.5; margin-bottom: 2.5rem; }
+
+.wrap { width: min(100% - 2 * var(--gap), var(--wrap)); margin-inline: auto; }
+section { padding-block: clamp(4rem, 9vw, 7rem); }
+
+.skip { position: absolute; left: -999px; top: 0; background: var(--marigold); color: var(--ink); padding: .5rem 1rem; z-index: 100; }
+.skip:focus { left: 1rem; }
+
+/* Header */
+.site-header {
+  position: sticky; top: 0; z-index: 50;
+  background: color-mix(in srgb, var(--indigo-deep) 94%, transparent);
+  backdrop-filter: blur(8px);
+}
+.header-inner { display: flex; align-items: center; justify-content: space-between; padding-block: .9rem; }
+.brand { color: #fff; font-weight: 800; font-size: 1.25rem; text-decoration: none; }
+.brand:hover { color: var(--marigold); }
+.nav { display: flex; gap: 1.75rem; align-items: center; }
+.nav a { color: #E3E6F2; text-decoration: none; font-family: var(--display); font-weight: 500; font-size: 1rem; }
+.nav a:hover { color: var(--marigold); }
+.nav .nav-give { background: var(--marigold); color: var(--ink); padding: .45rem 1.1rem; border-radius: 999px; font-weight: 700; }
+.nav .nav-give:hover { background: #fff; color: var(--ink); }
+.nav-toggle { display: none; }
+
+/* Buttons */
+.btn {
+  display: inline-block; text-decoration: none; font-weight: 700; font-size: 1.05rem;
+  padding: .85rem 1.6rem; border-radius: 999px; border: 2px solid transparent;
+  transition: background-color .2s, color .2s, border-color .2s;
+}
+.btn-gold { background: var(--marigold); color: var(--ink); }
+.btn-gold:hover { background: #fff; color: var(--ink); }
+.btn-line { border-color: currentColor; color: #fff; }
+.btn-line:hover { background: #fff; color: var(--indigo); border-color: #fff; }
+.btn-ink { background: var(--indigo); color: #fff; border: 0; cursor: pointer; font-family: var(--display); }
+.btn-ink:hover { background: var(--forest); color: #fff; }
+
+/* Hero — the one loud moment */
+.hero {
+  position: relative;
+  background: var(--indigo);
+  color: #fff;
+  padding-top: clamp(4rem, 10vw, 8rem);
+  padding-bottom: calc(clamp(4rem, 10vw, 8rem) + 56px);
+  overflow: hidden;
+}
+.hero-place { color: var(--marigold-soft); font-weight: 500; font-size: var(--step-1); margin-bottom: 1.5rem; }
+.hero-title {
+  font-size: var(--step-4); line-height: .98; font-weight: 800; letter-spacing: -0.035em;
+  margin: 0 0 2rem; max-width: 14ch;
+}
+.hero-title span { display: block; }
+.hero-sub { font-size: var(--step-1); line-height: 1.5; color: #D6DAEC; max-width: 40ch; margin-bottom: 2.25rem; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 1rem; }
+
+/* Woven band, after the pattern borders of Lanna textiles */
+.weave {
+  position: absolute; left: 0; right: 0; bottom: 0; height: 56px;
+  background:
+    repeating-linear-gradient(45deg, var(--marigold) 0 10px, transparent 10px 20px),
+    repeating-linear-gradient(-45deg, var(--forest) 0 10px, transparent 10px 20px),
+    var(--indigo-deep);
+  background-size: 28px 28px;
+  border-top: 6px solid var(--marigold);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero-title span { opacity: 0; transform: translateY(.4em); animation: rise .7s cubic-bezier(.2,.7,.2,1) forwards; }
+  .hero-title span:nth-child(2) { animation-delay: .15s; }
+  .hero-title span:nth-child(3) { animation-delay: .5s; }
+  @keyframes rise { to { opacity: 1; transform: none; } }
+}
+
+/* Story */
+.story-grid { display: grid; grid-template-columns: 5fr 7fr; gap: clamp(2rem, 5vw, 5rem); align-items: start; }
+.story-photo { margin: 0; position: sticky; top: 6rem; }
+.story-photo img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 4px; }
+.story-photo.no-img img { display: none; }
+.story-photo.no-img::before {
+  content: "Family photo"; display: grid; place-items: center; aspect-ratio: 4 / 5;
+  background: var(--indigo); color: var(--marigold-soft); font-family: var(--display); border-radius: 4px;
+}
+.story-photo figcaption { font-size: var(--step--1); color: var(--muted); margin-top: .75rem; font-style: italic; }
+.pull {
+  margin: 2.5rem 0 0; padding-left: 1.25rem; border-left: 4px solid var(--marigold);
+  font-family: var(--display); font-weight: 700; font-size: var(--step-2); line-height: 1.2; color: var(--indigo); max-width: 28ch;
+}
+
+/* Path — numbered because it is a sequence */
+.work { background: #fff; border-block: 1px solid var(--line); }
+.path { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--gap); counter-reset: step; }
+.path li { counter-increment: step; position: relative; padding-top: 4.25rem; }
+.path li::before {
+  content: counter(step); position: absolute; top: 0; left: 0;
+  font-family: var(--display); font-weight: 800; font-size: 3rem; line-height: 1; color: var(--marigold);
+}
+.path li:not(:last-child)::after {
+  content: ""; position: absolute; top: 1.5rem; left: 3rem; right: calc(-1 * var(--gap) + .75rem);
+  height: 2px; background: var(--line);
+}
+.path p { color: var(--muted); }
+
+/* Ministries */
+.ministry-list { margin: 0; border-top: 2px solid var(--ink); }
+.ministry-list > div {
+  display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--gap);
+  padding-block: 1.5rem; border-bottom: 1px solid var(--line);
+}
+.ministry-list dt { font-weight: 700; font-size: var(--step-1); color: var(--indigo); }
+.ministry-list dd { margin: 0; color: var(--muted); }
+
+/* Values */
+.values { background: var(--forest); color: #fff; }
+.values h2 { color: #fff; }
+.values-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem 3rem; }
+.values-grid p { font-size: var(--step-1); line-height: 1.45; color: #DCE8E1; margin: 0; }
+.values-grid strong { color: var(--marigold-soft); font-family: var(--display); }
+
+/* Updates */
+.updates-head { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; flex-wrap: wrap; }
+.text-link { font-family: var(--display); font-weight: 600; }
+.update-list { list-style: none; padding: 0; margin: 1rem 0 3.5rem; border-top: 1px solid var(--line); }
+.update-list a {
+  display: grid; grid-template-columns: 7rem 1fr; gap: 1rem; padding-block: 1.1rem;
+  border-bottom: 1px solid var(--line); text-decoration: none; color: var(--ink);
+}
+.update-list a:hover .u-title { color: var(--indigo); text-decoration: underline; }
+.u-date { color: var(--muted); font-size: var(--step--1); padding-top: .2rem; }
+.u-title { font-size: var(--step-1); line-height: 1.35; }
+.signup { background: #fff; border: 1px solid var(--line); padding: 1.75rem; border-radius: 6px; max-width: 40rem; }
+.signup label { display: block; font-family: var(--display); font-weight: 700; margin-bottom: .75rem; }
+.signup-row { display: flex; gap: .75rem; flex-wrap: wrap; }
+.signup input {
+  flex: 1 1 14rem; font: inherit; font-size: 1rem; padding: .8rem 1rem;
+  border: 1.5px solid var(--line); border-radius: 999px; background: var(--paper);
+}
+.signup input:focus { border-color: var(--indigo); outline: none; box-shadow: 0 0 0 3px var(--marigold-soft); }
+
+/* Give */
+.give { background: var(--indigo-deep); color: #fff; }
+.give h2 { color: #fff; font-size: clamp(2.5rem, 5vw, 3.75rem); }
+.give .lead strong { color: var(--marigold); font-family: var(--display); }
+.give p { color: #D6DAEC; }
+.give-grid { display: grid; grid-template-columns: 7fr 5fr; gap: clamp(2rem, 5vw, 5rem); }
+.give-actions { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 2rem; }
+.give-ways { background: var(--indigo); padding: 2rem; border-radius: 6px; border-top: 4px solid var(--marigold); }
+.give-ways h3 { color: var(--marigold-soft); }
+.give-ways dl { margin: 0; }
+.give-ways dl > div { padding-block: 1rem; border-bottom: 1px solid rgba(255,255,255,.12); }
+.give-ways dl > div:last-child { border-bottom: 0; }
+.give-ways dt { font-weight: 700; color: #fff; }
+.give-ways dd { margin: .25rem 0 0; color: #C9CEE3; font-size: 1rem; }
+.give-ways a { color: var(--marigold); }
+
+/* Meet */
+.meet { text-align: left; }
+.meet p { font-size: var(--step-1); line-height: 1.5; color: var(--muted); }
+
+/* Footer */
+.site-footer { background: var(--ink); color: #B9BDCB; padding-block: 3.5rem 2rem; font-size: 1rem; }
+.footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: var(--gap); }
+.footer-grid a { display: block; color: #E3E6F2; text-decoration: none; margin-bottom: .35rem; }
+.footer-grid a:hover { color: var(--marigold); }
+.footer-h { color: #fff; font-weight: 700; margin-bottom: .5rem; }
+.footer-base { margin-top: 2.5rem; padding-top: 1.25rem; border-top: 1px solid #2E3245; font-size: var(--step--1); }
+
+/* Responsive */
+@media (max-width: 860px) {
+  .nav-toggle {
+    display: block; background: none; border: 1.5px solid #fff; color: #fff; border-radius: 999px;
+    padding: .4rem 1rem; font-family: var(--display); font-size: 1rem; cursor: pointer;
+  }
+  .nav {
+    display: none; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; align-items: flex-start;
+    gap: 1.1rem; padding: 1.5rem var(--gap) 2rem; background: var(--indigo-deep);
+  }
+  .nav.open { display: flex; }
+  .story-grid, .give-grid { grid-template-columns: 1fr; }
+  .story-photo { position: static; max-width: 26rem; }
+  .path { grid-template-columns: 1fr; gap: 2.5rem; }
+  .path li:not(:last-child)::after { display: none; }
+  .ministry-list > div { grid-template-columns: 1fr; gap: .4rem; }
+  .values-grid { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+  .footer-grid > div:first-child { grid-column: 1 / -1; }
+}
+@media (max-width: 520px) {
+  .update-list a { grid-template-columns: 1fr; gap: .2rem; }
+}
