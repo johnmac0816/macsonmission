@@ -4,16 +4,9 @@ The refreshed website for John & Rina Macadangdang, missionaries with Within Rea
 
 It is a plain static site: `index.html`, `styles.css` and `main.js`. It needs no build step and no WordPress.
 
-## Images to add
+## Photos
 
-Put these files in `assets/img/`. You can download the originals from the current WordPress site:
-
-| File | Where it's used | Original |
-|---|---|---|
-| `family.jpg` | Our story section (portrait, about 4:5) | the family photo on the current homepage |
-| `share.jpg` | Link preview on Facebook and Messenger (1200×630) | `/wp-content/uploads/2022/01/facebook-cover.jpg` |
-
-Until `family.jpg` is added, the page shows an indigo placeholder.
+All photos in `assets/img/` are John's own, picked from his "Doanloaded Photos" folder, resized for the web and stripped of GPS location data. To swap one, replace the file with a new photo of the same name.
 
 ## Still to wire up
 
