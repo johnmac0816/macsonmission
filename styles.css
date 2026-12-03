@@ -99,18 +99,18 @@ section { padding-block: clamp(4rem, 9vw, 7rem); }
 .hero-photo { position: absolute; inset: 0; background-size: cover; background-position: center; }
 /* Doi Inthanon's twin pagodas above the mountains */
 .hero-photo-a { background-image: url("https://images.unsplash.com/photo-1512553353614-82a7370096dc?auto=format&fit=crop&w=2000&q=70"); background-position: 18% 62%; }
-@media (min-width: 861px) { .hero-photo { left: 34%; -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 35%); mask-image: linear-gradient(90deg, transparent 0, #000 35%); } }
+@media (min-width: 861px) { .hero-photo { left: 28%; -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 28%); mask-image: linear-gradient(90deg, transparent 0, #000 28%); } }
 /* Monks walking past a Chiang Mai temple wall */
 .hero-photo-b { background-image: url("https://images.unsplash.com/photo-1576073880470-702df70825fc?auto=format&fit=crop&w=2000&q=70"); background-position: 75% 55%; opacity: 0; }
 /* Indigo wash keeps the headline readable over any photo */
 .hero-bg::after {
   content: ""; position: absolute; inset: 0;
   background:
-    linear-gradient(90deg, var(--indigo-deep) 0%, var(--indigo) 38%, rgba(14,77,92,.55) 52%, rgba(14,77,92,.08) 80%, rgba(14,77,92,0) 100%),
-    linear-gradient(0deg, rgba(8,50,61,.55) 0%, rgba(8,50,61,0) 35%);
+    linear-gradient(90deg, var(--indigo-deep) 0%, rgba(14,77,92,.96) 30%, rgba(14,77,92,.4) 48%, rgba(14,77,92,0) 72%),
+    linear-gradient(0deg, rgba(8,50,61,.4) 0%, rgba(8,50,61,0) 30%);
 }
 @media (max-width: 860px) {
-  .hero-bg::after { background: linear-gradient(180deg, rgba(8,50,61,.75) 0%, rgba(14,77,92,.88) 60%, rgba(8,50,61,.95) 100%); }
+  .hero-bg::after { background: linear-gradient(180deg, rgba(8,50,61,.55) 0%, rgba(14,77,92,.72) 55%, rgba(8,50,61,.9) 100%); }
 }
 @media (prefers-reduced-motion: no-preference) {
   .hero-photo-b { animation: swap 16s ease-in-out 4s infinite; }
