@@ -1,15 +1,14 @@
-/* Macs on Mission — palette drawn from northern Thai indigo cloth (mor hom),
-   marigold offerings, and Doi Suthep forest green. */
+/* Macs on Mission — dark teal blue, trail orange, slate grey. */
 :root {
-  --indigo: #1E2A5E;
-  --indigo-deep: #131B3F;
-  --marigold: #E9A23B;
-  --marigold-soft: #F6D9A6;
-  --forest: #2E5A45;
-  --paper: #F6F7F3;
-  --ink: #1A1D2B;
-  --muted: #555B6E;
-  --line: #D9DCE3;
+  --indigo: #0E4D5C;
+  --indigo-deep: #08323D;
+  --marigold: #F2811D;
+  --marigold-soft: #FAD0A8;
+  --forest: #4B5961;
+  --paper: #F2F4F5;
+  --ink: #1C2428;
+  --muted: #5A666D;
+  --line: #D7DDE0;
 
   --display: Calibri, Carlito, "Segoe UI", system-ui, sans-serif;
   --body: Calibri, Carlito, "Segoe UI", system-ui, sans-serif;
@@ -67,7 +66,7 @@ section { padding-block: clamp(4rem, 9vw, 7rem); }
 .brand { color: #fff; font-weight: 700; font-size: 1.25rem; text-decoration: none; }
 .brand:hover { color: var(--marigold); }
 .nav { display: flex; gap: 1.75rem; align-items: center; }
-.nav a { color: #E3E6F2; text-decoration: none; font-family: var(--display); font-weight: 400; font-size: 1rem; }
+.nav a { color: #E4EEF0; text-decoration: none; font-family: var(--display); font-weight: 400; font-size: 1rem; }
 .nav a:hover { color: var(--marigold); }
 .nav .nav-give { background: var(--marigold); color: var(--ink); padding: .45rem 1.1rem; border-radius: 999px; font-weight: 700; }
 .nav .nav-give:hover { background: #fff; color: var(--ink); }
@@ -107,11 +106,11 @@ section { padding-block: clamp(4rem, 9vw, 7rem); }
 .hero-bg::after {
   content: ""; position: absolute; inset: 0;
   background:
-    linear-gradient(90deg, var(--indigo-deep) 0%, var(--indigo) 38%, rgba(30,42,94,.55) 52%, rgba(30,42,94,.08) 80%, rgba(30,42,94,0) 100%),
-    linear-gradient(0deg, rgba(19,27,63,.55) 0%, rgba(19,27,63,0) 35%);
+    linear-gradient(90deg, var(--indigo-deep) 0%, var(--indigo) 38%, rgba(14,77,92,.55) 52%, rgba(14,77,92,.08) 80%, rgba(14,77,92,0) 100%),
+    linear-gradient(0deg, rgba(8,50,61,.55) 0%, rgba(8,50,61,0) 35%);
 }
 @media (max-width: 860px) {
-  .hero-bg::after { background: linear-gradient(180deg, rgba(19,27,63,.75) 0%, rgba(30,42,94,.88) 60%, rgba(19,27,63,.95) 100%); }
+  .hero-bg::after { background: linear-gradient(180deg, rgba(8,50,61,.75) 0%, rgba(14,77,92,.88) 60%, rgba(8,50,61,.95) 100%); }
 }
 @media (prefers-reduced-motion: no-preference) {
   .hero-photo-b { animation: swap 16s ease-in-out 4s infinite; }
@@ -123,7 +122,7 @@ section { padding-block: clamp(4rem, 9vw, 7rem); }
   margin: 0 0 2rem; max-width: 19ch;
 }
 .hero-title span { display: block; }
-.hero-sub { font-size: var(--step-1); line-height: 1.5; color: #D6DAEC; max-width: 40ch; margin-bottom: 2.25rem; }
+.hero-sub { font-size: var(--step-1); line-height: 1.5; color: #CFE0E4; max-width: 40ch; margin-bottom: 2.25rem; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 1rem; }
 
 /* Woven band, after the pattern borders of Lanna textiles */
@@ -186,7 +185,7 @@ section { padding-block: clamp(4rem, 9vw, 7rem); }
 .values { background: var(--forest); color: #fff; }
 .values h2 { color: #fff; }
 .values-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem 3rem; }
-.values-grid p { font-size: var(--step-1); line-height: 1.45; color: #DCE8E1; margin: 0; }
+.values-grid p { font-size: var(--step-1); line-height: 1.45; color: #E2E7EA; margin: 0; }
 .values-grid strong { color: var(--marigold-soft); font-family: var(--display); }
 
 /* Updates */
@@ -213,7 +212,7 @@ section { padding-block: clamp(4rem, 9vw, 7rem); }
 .give { background: var(--indigo-deep); color: #fff; }
 .give h2 { color: #fff; font-size: clamp(2.5rem, 5vw, 3.75rem); }
 .give .lead strong { color: var(--marigold); font-family: var(--display); }
-.give p { color: #D6DAEC; }
+.give p { color: #CFE0E4; }
 .give-grid { display: grid; grid-template-columns: 7fr 5fr; gap: clamp(2rem, 5vw, 5rem); }
 .give-actions { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 2rem; }
 .give-ways { background: var(--indigo); padding: 2rem; border-radius: 6px; border-top: 4px solid var(--marigold); }
@@ -222,7 +221,7 @@ section { padding-block: clamp(4rem, 9vw, 7rem); }
 .give-ways dl > div { padding-block: 1rem; border-bottom: 1px solid rgba(255,255,255,.12); }
 .give-ways dl > div:last-child { border-bottom: 0; }
 .give-ways dt { font-weight: 700; color: #fff; }
-.give-ways dd { margin: .25rem 0 0; color: #C9CEE3; font-size: 1rem; }
+.give-ways dd { margin: .25rem 0 0; color: #BFD3D8; font-size: 1rem; }
 .give-ways a { color: var(--marigold); }
 
 /* Meet */
@@ -230,12 +229,12 @@ section { padding-block: clamp(4rem, 9vw, 7rem); }
 .meet p { font-size: var(--step-1); line-height: 1.5; color: var(--muted); }
 
 /* Footer */
-.site-footer { background: var(--ink); color: #B9BDCB; padding-block: 3.5rem 2rem; font-size: 1rem; }
+.site-footer { background: var(--ink); color: #AAB5BA; padding-block: 3.5rem 2rem; font-size: 1rem; }
 .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: var(--gap); }
-.footer-grid a { display: block; color: #E3E6F2; text-decoration: none; margin-bottom: .35rem; }
+.footer-grid a { display: block; color: #E4EEF0; text-decoration: none; margin-bottom: .35rem; }
 .footer-grid a:hover { color: var(--marigold); }
 .footer-h { color: #fff; font-weight: 700; margin-bottom: .5rem; }
-.footer-base { margin-top: 2.5rem; padding-top: 1.25rem; border-top: 1px solid #2E3245; font-size: var(--step--1); }
+.footer-base { margin-top: 2.5rem; padding-top: 1.25rem; border-top: 1px solid #323C41; font-size: var(--step--1); }
 
 /* Responsive */
 @media (max-width: 860px) {
@@ -315,7 +314,7 @@ section { padding-block: clamp(4rem, 9vw, 7rem); }
   box-shadow: 0 0 0 6px #fff, 0 0 0 8px var(--marigold-soft);
   position: relative; z-index: 1;
 }
-.path li:last-child .marker { background: var(--forest); color: #fff; }
+.path li:last-child .marker { background: var(--indigo); color: #fff; }
 .marker svg { width: 3.6rem; height: 3.6rem; fill: currentColor; }
 .marker svg .line { fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
 .marker svg .line.thick { stroke-width: 5; }
