@@ -112,10 +112,10 @@ section { padding-block: clamp(4rem, 9vw, 7rem); }
 @media (max-width: 860px) {
   .hero-bg::after { background: linear-gradient(180deg, rgba(8,50,61,.55) 0%, rgba(14,77,92,.72) 55%, rgba(8,50,61,.9) 100%); }
 }
-@media (prefers-reduced-motion: no-preference) {
-  .hero-photo-b { animation: swap 16s ease-in-out 4s infinite; }
-  @keyframes swap { 0%, 40% { opacity: 0; } 50%, 90% { opacity: 1; } 100% { opacity: 0; } }
-}
+/* Photo swap: temples & mountains <-> people, every ~6 seconds.
+   A gentle crossfade, so it runs even with Reduce Motion on. */
+.hero-photo-b { animation: swap 12s ease-in-out 0s infinite; }
+@keyframes swap { 0%, 38% { opacity: 0; } 50%, 88% { opacity: 1; } 100% { opacity: 0; } }
 .hero-place { color: var(--marigold-soft); font-weight: 700; letter-spacing: .02em; font-size: var(--step-1); margin-bottom: 1.5rem; }
 .hero-title {
   font-size: var(--step-4); line-height: .95; font-weight: 700; letter-spacing: -0.02em;
@@ -265,7 +265,7 @@ section { padding-block: clamp(4rem, 9vw, 7rem); }
 /* Slow push-in on the hero photos, like the camera is moving up the mountain */
 @media (prefers-reduced-motion: no-preference) {
   .hero-photo { animation-name: drift; animation-duration: 24s; animation-timing-function: ease-in-out; animation-iteration-count: infinite; animation-direction: alternate; }
-  .hero-photo-b { animation: swap 16s ease-in-out 4s infinite, drift 24s ease-in-out infinite alternate; }
+  .hero-photo-b { animation: swap 12s ease-in-out 0s infinite, drift 24s ease-in-out infinite alternate; }
   @keyframes drift { from { transform: scale(1); } to { transform: scale(1.09) translateX(-1.5%); } }
 }
 .hero { isolation: isolate; }
