@@ -11,15 +11,15 @@
   --muted: #555B6E;
   --line: #D9DCE3;
 
-  --display: "Bricolage Grotesque", system-ui, sans-serif;
-  --body: "Source Serif 4", Georgia, serif;
+  --display: Calibri, Carlito, "Segoe UI", system-ui, sans-serif;
+  --body: Calibri, Carlito, "Segoe UI", system-ui, sans-serif;
 
   --step--1: 0.875rem;
   --step-0: 1.125rem;
   --step-1: 1.375rem;
   --step-2: 1.75rem;
   --step-3: 2.5rem;
-  --step-4: clamp(2.75rem, 7vw, 5.5rem);
+  --step-4: clamp(3rem, 7.5vw, 6rem);
 
   --wrap: 72rem;
   --gap: clamp(1.25rem, 3vw, 2.5rem);
@@ -32,8 +32,8 @@ body {
   background: var(--paper);
   color: var(--ink);
   font-family: var(--body);
-  font-size: var(--step-0);
-  line-height: 1.65;
+  font-size: 1.1875rem;
+  line-height: 1.6;
   -webkit-font-smoothing: antialiased;
 }
 img { max-width: 100%; display: block; }
@@ -45,7 +45,7 @@ h1, h2, h3, .brand, .btn, dt, .footer-h, .hero-place, .u-date {
   font-family: var(--display);
   letter-spacing: -0.01em;
 }
-h2 { font-size: var(--step-3); line-height: 1.1; margin: 0 0 1rem; font-weight: 800; }
+h2 { font-size: var(--step-3); line-height: 1.1; margin: 0 0 1rem; font-weight: 700; }
 h3 { font-size: var(--step-1); line-height: 1.25; margin: 0 0 .5rem; font-weight: 700; }
 p { margin: 0 0 1rem; max-width: 65ch; }
 .lead { font-size: var(--step-1); line-height: 1.5; }
@@ -64,10 +64,10 @@ section { padding-block: clamp(4rem, 9vw, 7rem); }
   backdrop-filter: blur(8px);
 }
 .header-inner { display: flex; align-items: center; justify-content: space-between; padding-block: .9rem; }
-.brand { color: #fff; font-weight: 800; font-size: 1.25rem; text-decoration: none; }
+.brand { color: #fff; font-weight: 700; font-size: 1.25rem; text-decoration: none; }
 .brand:hover { color: var(--marigold); }
 .nav { display: flex; gap: 1.75rem; align-items: center; }
-.nav a { color: #E3E6F2; text-decoration: none; font-family: var(--display); font-weight: 500; font-size: 1rem; }
+.nav a { color: #E3E6F2; text-decoration: none; font-family: var(--display); font-weight: 400; font-size: 1rem; }
 .nav a:hover { color: var(--marigold); }
 .nav .nav-give { background: var(--marigold); color: var(--ink); padding: .45rem 1.1rem; border-radius: 999px; font-weight: 700; }
 .nav .nav-give:hover { background: #fff; color: var(--ink); }
@@ -117,10 +117,10 @@ section { padding-block: clamp(4rem, 9vw, 7rem); }
   .hero-photo-b { animation: swap 16s ease-in-out 4s infinite; }
   @keyframes swap { 0%, 40% { opacity: 0; } 50%, 90% { opacity: 1; } 100% { opacity: 0; } }
 }
-.hero-place { color: var(--marigold-soft); font-weight: 500; font-size: var(--step-1); margin-bottom: 1.5rem; }
+.hero-place { color: var(--marigold-soft); font-weight: 700; letter-spacing: .02em; font-size: var(--step-1); margin-bottom: 1.5rem; }
 .hero-title {
-  font-size: var(--step-4); line-height: .98; font-weight: 800; letter-spacing: -0.035em;
-  margin: 0 0 2rem; max-width: 14ch;
+  font-size: var(--step-4); line-height: .95; font-weight: 700; letter-spacing: -0.02em;
+  margin: 0 0 2rem; max-width: 19ch;
 }
 .hero-title span { display: block; }
 .hero-sub { font-size: var(--step-1); line-height: 1.5; color: #D6DAEC; max-width: 40ch; margin-bottom: 2.25rem; }
@@ -165,7 +165,7 @@ section { padding-block: clamp(4rem, 9vw, 7rem); }
 .path li { counter-increment: step; position: relative; padding-top: 4.25rem; }
 .path li::before {
   content: counter(step); position: absolute; top: 0; left: 0;
-  font-family: var(--display); font-weight: 800; font-size: 3rem; line-height: 1; color: var(--marigold);
+  font-family: var(--display); font-weight: 700; font-size: 3rem; line-height: 1; color: var(--marigold);
 }
 .path li:not(:last-child)::after {
   content: ""; position: absolute; top: 1.5rem; left: 3rem; right: calc(-1 * var(--gap) + .75rem);
@@ -191,7 +191,7 @@ section { padding-block: clamp(4rem, 9vw, 7rem); }
 
 /* Updates */
 .updates-head { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; flex-wrap: wrap; }
-.text-link { font-family: var(--display); font-weight: 600; }
+.text-link { font-family: var(--display); font-weight: 700; }
 .update-list { list-style: none; padding: 0; margin: 1rem 0 3.5rem; border-top: 1px solid var(--line); }
 .update-list a {
   display: grid; grid-template-columns: 7rem 1fr; gap: 1rem; padding-block: 1.1rem;
@@ -259,4 +259,49 @@ section { padding-block: clamp(4rem, 9vw, 7rem); }
 }
 @media (max-width: 520px) {
   .update-list a { grid-template-columns: 1fr; gap: .2rem; }
+}
+
+/* ---------- Adventure layer: movement, maps, trails ---------- */
+
+/* Slow push-in on the hero photos, like the camera is moving up the mountain */
+@media (prefers-reduced-motion: no-preference) {
+  .hero-photo { animation-name: drift; animation-duration: 24s; animation-timing-function: ease-in-out; animation-iteration-count: infinite; animation-direction: alternate; }
+  .hero-photo-b { animation: swap 16s ease-in-out 4s infinite, drift 24s ease-in-out infinite alternate; }
+  @keyframes drift { from { transform: scale(1); } to { transform: scale(1.09) translateX(-1.5%); } }
+}
+.hero { isolation: isolate; }
+.hero-bg { overflow: hidden; }
+
+/* Buttons feel ready to go */
+.btn { transition: background-color .2s, color .2s, border-color .2s, transform .15s; }
+.btn:hover { transform: translateY(-2px); }
+.btn:active { transform: translateY(0); }
+
+/* Topographic contour lines — a hiking-map texture, faint */
+.values, .give { position: relative; overflow: hidden; }
+.values > .wrap, .give > .wrap { position: relative; z-index: 1; }
+.values::before, .give::before {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='400' viewBox='0 0 600 400' fill='none' stroke='white' stroke-width='1.2'%3E%3Cpath d='M-20 320 C80 260 160 330 260 280 S440 180 620 230'/%3E%3Cpath d='M-20 280 C90 220 170 290 270 240 S430 140 620 190'/%3E%3Cpath d='M-20 240 C100 180 180 250 280 200 S420 100 620 150'/%3E%3Cpath d='M-20 200 C110 140 190 210 290 160 S410 60 620 110'/%3E%3Cpath d='M-20 160 C120 100 200 170 300 120 S400 20 620 70'/%3E%3Cpath d='M-20 120 C130 60 210 130 310 80 S390 -20 620 30'/%3E%3Cpath d='M-20 360 C70 300 150 370 250 320 S450 220 620 270'/%3E%3Cpath d='M-20 400 C60 340 140 410 240 360 S460 260 620 310'/%3E%3Cellipse cx='455' cy='95' rx='38' ry='18'/%3E%3Cellipse cx='455' cy='95' rx='18' ry='8'/%3E%3C/svg%3E");
+  background-size: 900px 600px; opacity: .09;
+}
+
+/* The disciple path becomes a trail: dashed route, round trail markers */
+.path li { padding-top: 5rem; }
+.path li::before {
+  width: 3.5rem; height: 3.5rem; border-radius: 50%;
+  display: grid; place-items: center;
+  background: var(--marigold); color: var(--ink);
+  font-size: 1.75rem; box-shadow: 0 0 0 6px #fff, 0 0 0 8px var(--marigold-soft);
+}
+.path li:not(:last-child)::after {
+  top: 1.75rem; left: 4.5rem; right: calc(-1 * var(--gap) + 1rem);
+  height: 0; background: none; border-top: 3px dashed var(--forest); opacity: .55;
+}
+.path li:last-child::before { background: var(--forest); color: #fff; }
+
+/* Section headings get a short trail-blaze mark */
+.story h2::after, .work h2::after, .ministries h2::after, .updates h2::after, .meet h2::after {
+  content: ""; display: block; width: 3rem; height: 5px; margin-top: .9rem;
+  background: var(--marigold); border-radius: 3px; transform: skewX(-20deg);
 }
